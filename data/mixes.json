@@ -1,0 +1,351 @@
+[
+ {
+  "name": "Vom Groove zur Hauptbühne",
+  "sub": "Tech House, Melodic, Trance-Moment, Techno, Mainstage",
+  "total": 5444,
+  "tracks": [
+   {
+    "ph": "Warm-up",
+    "g": "melo",
+    "a": [
+     "CAMELPHAT"
+    ],
+    "t": "Love Dub Down",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 127,
+    "k": "5B",
+    "len": 281,
+    "mb": 127,
+    "ov": 16,
+    "yt": "",
+    "bp": "",
+    "n": "Gleiche Tonart. Lass den Groove lange übereinander laufen.",
+    "at": 0
+   },
+   {
+    "ph": "",
+    "g": "tech",
+    "a": [
+     "Solardo",
+     "Eli Brown"
+    ],
+    "t": "XTC",
+    "v": "Extended Mix",
+    "y": "2019",
+    "b": 128,
+    "k": "5B",
+    "len": 423,
+    "mb": 127,
+    "ov": 8,
+    "yt": "",
+    "bp": "track/t/12262333",
+    "n": "Von Dur nach Moll auf derselben Zahl: wird sofort dunkler.",
+    "at": 251
+   },
+   {
+    "ph": "",
+    "g": "tech",
+    "a": [
+     "Afrojack",
+     "Parris Mitchell",
+     "Waxmaster"
+    ],
+    "t": "Hell Yea",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 128,
+    "k": "5A",
+    "len": 304,
+    "mb": 128,
+    "ov": 8,
+    "yt": "",
+    "bp": "",
+    "n": "Gleiche Tonart. Vocal raus, dann die Melodie rein.",
+    "at": 662
+   },
+   {
+    "ph": "Melodic",
+    "g": "melo",
+    "a": [
+     "KREAM",
+     "BJOERN"
+    ],
+    "t": "Keep Me Up",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 128,
+    "k": "5A",
+    "len": 316,
+    "mb": 128,
+    "ov": 16,
+    "yt": "",
+    "bp": "",
+    "n": "Eine Stufe höher. Langer Übergang, die Melodien tragen sich.",
+    "at": 951
+   },
+   {
+    "ph": "",
+    "g": "melo",
+    "a": [
+     "Joris Voorn",
+     "METODI",
+     "Mari Ferrari"
+    ],
+    "t": "Darkness",
+    "v": "Original Mix",
+    "y": "2026",
+    "b": 131,
+    "k": "6A",
+    "len": 265,
+    "mb": 128,
+    "ov": 8,
+    "yt": "",
+    "bp": "",
+    "n": "Gleiche Tonart. Im Break wechseln, dann trifft der Drop.",
+    "at": 1237
+   },
+   {
+    "ph": "Future Rave",
+    "g": "main",
+    "a": [
+     "David Guetta",
+     "MORTEN"
+    ],
+    "t": "Together",
+    "v": "Extended Mix",
+    "y": "2022",
+    "b": 128,
+    "k": "6A",
+    "len": 286,
+    "mb": 128,
+    "ov": 8,
+    "yt": "",
+    "bp": "track/together/17022149",
+    "n": "Eine Stufe höher, gleicher Sound. Drop auf Drop geht hier gut.",
+    "at": 1493
+   },
+   {
+    "ph": "",
+    "g": "main",
+    "a": [
+     "David Guetta",
+     "MORTEN",
+     "John Martin"
+    ],
+    "t": "Impossible",
+    "v": "Extended Mix",
+    "y": "2021",
+    "b": 128,
+    "k": "7A",
+    "len": 258,
+    "mb": 128,
+    "ov": 8,
+    "yt": "",
+    "bp": "track/impossible-feat-john-martin/15322860",
+    "n": "Gleiche Tonart. Nach dem letzten Refrain Luft lassen.",
+    "at": 1764
+   },
+   {
+    "ph": "Trance-Moment",
+    "g": "trance",
+    "a": [
+     "Reflekt",
+     "Delline Bass"
+    ],
+    "t": "Need To Feel Loved",
+    "v": "Adam K & Soha Vocal Mix",
+    "y": "Klassiker",
+    "b": 128,
+    "k": "7A",
+    "len": 397,
+    "mb": 128,
+    "ov": 16,
+    "yt": "",
+    "bp": "",
+    "n": "Gleiche Tonart, 1 BPM schneller. Der emotionalste Übergang im Set.",
+    "at": 2007
+   },
+   {
+    "ph": "",
+    "g": "melo",
+    "a": [
+     "Mathame",
+     "Bonn"
+    ],
+    "t": "Follow",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 129,
+    "k": "7A",
+    "len": 335,
+    "mb": 129,
+    "ov": 8,
+    "yt": "",
+    "bp": "track/follow/29632120",
+    "n": "Eine Stufe höher. Piano-Thema im Break einfaden.",
+    "at": 2374
+   },
+   {
+    "ph": "",
+    "g": "melo",
+    "a": [
+     "Kryder"
+    ],
+    "t": "Interstellar (Cornfield Chase)",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 130,
+    "k": "8A",
+    "len": 315,
+    "mb": 129,
+    "ov": 8,
+    "yt": "HLTL-kro3XA",
+    "bp": "track/interstellar-cornfield-chase/31231685",
+    "n": "Energie-Sprung: zwei Stufen höher. Kurz und hart wechseln, nur über die Drums.",
+    "at": 2694
+   },
+   {
+    "ph": "Techno-Peak",
+    "g": "tech",
+    "a": [
+     "PAWSA"
+    ],
+    "t": "WORLDWIDE",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 131,
+    "k": "10A",
+    "len": 341,
+    "mb": 130,
+    "ov": 8,
+    "yt": "",
+    "bp": "",
+    "n": "Gleiche Tonart. Bass tauschen, fertig.",
+    "at": 2997
+   },
+   {
+    "ph": "",
+    "g": "techno",
+    "a": [
+     "Adam Beyer",
+     "Bart Skils"
+    ],
+    "t": "Your Mind",
+    "v": "Original Mix",
+    "y": "2018",
+    "b": 126,
+    "k": "10A",
+    "len": 502,
+    "mb": 130,
+    "ov": 16,
+    "yt": "",
+    "bp": "track/your-mind/10670339",
+    "n": "Eine Stufe höher. Opus ganz leise anfangen und wachsen lassen.",
+    "at": 3326
+   },
+   {
+    "ph": "Mainstage-Finale",
+    "g": "prog",
+    "a": [
+     "Eric Prydz"
+    ],
+    "t": "Opus",
+    "v": "Original Mix",
+    "y": "2015",
+    "b": 126,
+    "k": "11A",
+    "len": 543,
+    "mb": 130,
+    "ov": 8,
+    "yt": "",
+    "bp": "",
+    "n": "Gleiche Tonart. Erst wechseln, wenn Opus ausgespielt ist.",
+    "at": 3783
+   },
+   {
+    "ph": "",
+    "g": "prog",
+    "a": [
+     "HALŌ",
+     "DubVision",
+     "Matisse & Sadko",
+     "Third Party",
+     "Bonn",
+     "FORS"
+    ],
+    "t": "Now Until Forever",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 131,
+    "k": "11A",
+    "len": 278,
+    "mb": 130,
+    "ov": 8,
+    "yt": "",
+    "bp": "",
+    "n": "Eine Stufe höher. Vom großen Gefühl zurück in den Groove.",
+    "at": 4294
+   },
+   {
+    "ph": "",
+    "g": "house",
+    "a": [
+     "IDEMI"
+    ],
+    "t": "Feel The Power",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 132,
+    "k": "12A",
+    "len": 341,
+    "mb": 130,
+    "ov": 8,
+    "yt": "",
+    "bp": "track/feel-the-power/31214797",
+    "n": "Von Moll nach Dur: macht den Raum heller.",
+    "at": 4560
+   },
+   {
+    "ph": "",
+    "g": "main",
+    "a": [
+     "MORTEN",
+     "David Guetta",
+     "Tinie Tempah"
+    ],
+    "t": "London",
+    "v": "Extended Mix",
+    "y": "2026",
+    "b": 130,
+    "k": "12B",
+    "len": 240,
+    "mb": 130,
+    "ov": 8,
+    "yt": "Wo5a1fW77b8",
+    "bp": "release/london-feat-tinie-tempah-extended-mix/7759978",
+    "n": "Gleiche Tonart. Letzter Track, alle Hände hoch.",
+    "at": 4891
+   },
+   {
+    "ph": "",
+    "g": "main",
+    "a": [
+     "Avicii"
+    ],
+    "t": "Levels",
+    "v": "Original Version",
+    "y": "2011",
+    "b": 126,
+    "k": "12B",
+    "len": 338,
+    "mb": 130,
+    "ov": 0,
+    "yt": "",
+    "bp": "track/levels/15757106",
+    "n": "",
+    "at": 5116
+   }
+  ]
+ }
+]
