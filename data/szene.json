@@ -214,5 +214,20 @@
 {"name": "MK", "g": "house"},
 {"name": "Kevin McKay", "g": "house"},
 {"name": "IDEMI", "g": "house"},
-{"name": "LP Giobbi", "g": "house"}
+{"name": "LP Giobbi", "g": "house"},
+{"name": "Chuckie", "g": "main"},
+{"name": "Sidney Samson", "g": "main"},
+{"name": "Bingo Players", "g": "main"},
+{"name": "Gregor Salto", "g": "main"},
+{"name": "Dyro", "g": "main"},
+{"name": "Dada Life", "g": "main"},
+{"name": "Bob Sinclar", "g": "house"},
+{"name": "Roger Sanchez", "g": "house"},
+{"name": "Martin Solveig", "g": "house"},
+{"name": "Armand Van Helden", "g": "house"},
+{"name": "Dirty South", "g": "prog"},
+{"name": "Thomas Gold", "g": "prog"},
+{"name": "AN21", "g": "prog"},
+{"name": "Arno Cost", "g": "prog"},
+{"name": "Norman Doray", "g": "prog"}
 ]

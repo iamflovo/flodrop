@@ -48,5 +48,6 @@
 {"g": "house", "s": "House", "a": ["CASSIMM", "WARED", "Matteo Sodano", "Asiljonn"], "t": "U Got Me Crazy", "ty": "Single", "l": "Cecille", "b": 129, "k": "10B"},
 {"g": "techno", "s": "Techno", "a": ["Oliver Huntemann", "Andre Winter"], "t": "Liminal", "ty": "Single", "l": "Senso Sounds"},
 {"g": "main", "s": "Big Room", "a": ["2ACES", "JUNIVERZ"], "t": "Wasting Time", "ty": "Single", "l": "Revealed Recordings"},
-{"g": "tech", "s": "Bass House", "a": ["Luxo"], "t": "Let It Ride", "ty": "Single", "l": "Catch & Release", "b": 130, "k": "5B"}
+{"g": "tech", "s": "Bass House", "a": ["Luxo"], "t": "Let It Ride", "ty": "Single", "l": "Catch & Release", "b": 130, "k": "5B"},
+{"g": "house", "s": "House", "a": ["Bob Sinclar", "Diva Avari"], "t": "Fuk Dat", "ty": "Single", "sp": "a:462TEHCvzlXim0NXNCdDtO"}
 ]

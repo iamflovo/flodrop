@@ -98,17 +98,24 @@ const head=(h,p,x='',d='')=>`<div class="head"><div class="row">${d}<div><h1>${E
 const chip=(v,l,n,on,c)=>`<button class="pill" data-g="${v}" aria-pressed="${on}">${c?`<i style="--c:${c}"></i>`:''}${E(l)} <small>${n}</small></button>`;
 const tr=n=>n==1?'1 Track':n+' Tracks';
 
-const week=w=>{const ts=T.filter(t=>t.w==w.id),top=ts.filter(t=>best(t)<101),sc=ts.filter(scene),un=ts.filter(t=>!S.heard.includes(t.id));
+// Wichtig = Top 100, gefolgte Artists, dazu Szene und DJ-Charts passend zum Stil (Mainstage, Techno, Melodic, Trance, Tech House)
+const STIL={main:25,techno:25,melo:25,trance:25,tech:25,prog:25,hardt:15,house:0,pop:0,afro:0};
+const score=t=>{const b=best(t),p=Math.min(999,...ppl(t).map(n=>art(n)?.sz&&art(n).p||999));return (b<101?60+(101-b)*.4:p<102?45+(102-p)*.35:scene(t)?35:0)+(STIL[t.g]??-10)+(CH.some(c=>c.id==t.id)?20:0)};
+const major=ts=>{const s=new Map(ts.map(t=>[t,score(t)])),l=[...ts].sort((a,b)=>s.get(b)-s.get(a)||(s0(b)?1:0)-(s0(a)?1:0)),must=t=>best(t)<101||ppl(t).some(fw);let n=Math.max(12,36-l.filter(must).length);return l.filter(t=>must(t)||s.get(t)>=60&&n-->0)};
+
+const week=w=>{const ts=T.filter(t=>t.w==w.id),top=ts.filter(t=>best(t)<101),sc=ts.filter(scene),imp=major(ts),un=(fg?ts:imp).filter(t=>!S.heard.includes(t.id));
  $('#hero').innerHTML=`<div class="hero"><div><div class="big">${ts.length}</div><h1>${w==W[0]?'neue Tracks':'Tracks'}</h1><p>${span(w)}</p><p>${top.length} mit Top-100-DJs</p></div>${disc(ts,'KW',kw(w))}</div>`;
  document.querySelectorAll('#hero .groove').forEach(g=>g.style.opacity=fg&&GK.includes(fg)&&g.dataset.g!=fg?.15:1);
  const cnt=GK.map(g=>[g,ts.filter(t=>t.g==g).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
- let v=fu?un:ts,h=`<div class="acts">${PL?'<button class="pill" data-all aria-pressed="true">Alle abspielen</button>':''}<a class="pill" href="#charts">DJ-Charts</a></div><div class="chips">${chip('','Alle',ts.length,!fg)}${chip('top','Top 100',top.length,fg=='top')}${chip('sz','Szene',sc.length,fg=='sz')}<button class="pill" data-un aria-pressed="${fu}">Ungehört <small>${un.length}</small></button>${cnt.map(([g,n])=>chip(g,gn(g),n,fg==g,gc(g))).join('')}</div>`;
+ let v=fu?un:fg?ts:imp,h=`<div class="acts">${PL?'<button class="pill" data-all aria-pressed="true">Alle abspielen</button>':''}<a class="pill" href="#charts">DJ-Charts</a></div><div class="chips">${chip('','Wichtig',imp.length,!fg)}${chip('all','Alle',ts.length,fg=='all')}${chip('top','Top 100',top.length,fg=='top')}${chip('sz','Szene',sc.length,fg=='sz')}<button class="pill" data-un aria-pressed="${fu}">Ungehört <small>${un.length}</small></button>${cnt.map(([g,n])=>chip(g,gn(g),n,fg==g,gc(g))).join('')}</div>`;
  const ew=EX.weeks?.[w.id];if(!fg&&!fu&&ew)h+=`<div class="duo">${[['top','Track der Woche'],['tip','Geheimtipp']].map(([k,n])=>{const t=ew[k]&&ts.find(t=>t.t==ew[k][0]);return t?`<section class="pk"><h2>${n}</h2>${row(t)}<p>${E(ew[k][1])}</p></section>`:''}).join('')}</div>`;
  if(fg=='top')h+=sec('DJ Mag Top 100',byRank(v.filter(t=>best(t)<101)));
  else if(fg=='sz')h+=sec('DJs aus der Szene',byScene(v.filter(scene)));
- else if(fg)h+=sec(gn(fg),byRank(v.filter(t=>t.g==fg)),gc(fg));
+ else if(fg&&fg!='all')h+=sec(gn(fg),byRank(v.filter(t=>t.g==fg)),gc(fg));
+ else if(!fg){const pk=fu||!ew?[]:['top','tip'].map(k=>ew[k]?.[0]),l=v.filter(t=>!pk.includes(t.t)),mine=l.filter(t=>ppl(t).some(fw)),r=l.filter(t=>!mine.includes(t));h+=sec('Von deinen Artists',mine)+sec('Das Wichtigste',r.slice(0,12))+sec('Auch stark',r.slice(12))}
  else{const mine=v.filter(t=>ppl(t).some(fw)),r=v.filter(t=>!mine.includes(t)),tp=r.filter(t=>best(t)<101),sn=r.filter(t=>!tp.includes(t)&&scene(t));h+=sec('Von deinen Artists',byRank(mine))+sec('Aus den DJ Mag Top 100',byRank(tp))+sec('Aus der Szene',byScene(sn))+cnt.map(([g])=>sec(gn(g),byRank(r.filter(t=>t.g==g&&!tp.includes(t)&&!sn.includes(t))),gc(g))).join('')}
  if(!h.includes('<section'))h+='<p class="emp">Hier ist alles gehört. Tippe auf „Ungehört“, um wieder alle Tracks zu sehen.</p>';
+ if(!fg&&ts.length>imp.length)h+=`<button class="pill more" data-g="all" data-up>Alle ${ts.length} Releases zeigen</button>`;
  return h};
 const alist=()=>{const n0=W[0]?.id;let l=[...A.values()].filter(a=>(!af.g||a.g==af.g||a.t.some(t=>t.g==af.g))&&a.name.toLowerCase().includes(af.q.toLowerCase()));
  if(af.s=='top')l=l.filter(a=>a.n).sort((a,b)=>a.n-b.n);if(af.s=='sz')l=l.filter(a=>a.sz).sort((a,b)=>(a.p||999)-(b.p||999)||b.t.length-a.t.length||a.name.localeCompare(b.name));if(af.s=='neu')l=l.filter(a=>a.t.some(t=>t.w==n0)).sort((a,b)=>(a.n||999)-(b.n||999)||a.name.localeCompare(b.name));if(af.s=='viel')l.sort((a,b)=>b.t.length-a.t.length||(a.n||999)-(b.n||999));if(af.s=='az')l.sort((a,b)=>a.name.localeCompare(b.name,'de'));
@@ -159,7 +166,7 @@ document.addEventListener('click',async e=>{const q=s=>e.target.closest(s);let x
  if(x=q('[data-mo]')){const i=+x.dataset.mo;mo=mo==i?null:i;draw();return}
  if(x=q('[data-mcopy]')){try{await navigator.clipboard.writeText(MX[0].tracks.map((t,i)=>mmss(t.at)+'  '+t.a.join(', ')+' - '+t.t+' ('+t.v+')  '+t.mb+' BPM, '+t.k).join('\n'));x.textContent='Kopiert'}catch(e){x.textContent='Kopieren ging hier nicht'}return}
  if(q('[data-un]')){fu=!fu;keep();return}
- if(x=q('button[data-g]')){if(/^artist-/.test(cur))ag=x.dataset.g;else fg=x.dataset.g;keep();return}
+ if(x=q('button[data-g]')){if(/^artist-/.test(cur))ag=x.dataset.g;else fg=x.dataset.g;keep();if('up' in x.dataset)scrollTo(0,0);return}
  if((x=q('.groove'))&&$('#hero .hero')){fg=fg==x.dataset.g?'':x.dataset.g;keep();return}
  if(q('[data-more]')){lim+=80;$('#res')&&cur=='artists'?$('#res').innerHTML=alist():draw();return}
  if(x=q('[data-fol]')){tog('fol',x.dataset.fol);draw();return}
