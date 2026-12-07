@@ -40,7 +40,7 @@
 {"g": "hardt", "s": "Hard Techno", "a": ["T78"], "t": "Takeover", "ty": "Single"},
 {"g": "bass", "s": "Melodic Bass", "a": ["Trivecta", "SABAI"], "t": "Faded Dream", "ty": "Single"},
 {"g": "main", "s": "Mainstage", "a": ["Ummet Ozcan"], "t": "Abeyance", "ty": "Single"},
-{"g": "techno", "s": "Techno", "a": ["Victor Ruiz", "HNGT"], "t": "Dontcha", "ty": "Single"},
+{"g": "techno", "s": "Techno", "a": ["Victor Ruiz", "HNGT"], "t": "Dontcha", "ty": "Single", "b": 135, "k": "6B", "l": "Drumcode"},
 {"g": "trance", "s": "Trance", "a": ["Solarstone", "Essence"], "t": "Lunar Rings (Taisaku Remix)", "ty": "Remix", "l": "Pure Trance", "yt": "27NOdcVfTmo", "r": ["Taisaku"]},
 {"g": "trance", "s": "Trance", "a": ["Talla 2XLC"], "t": "One Night In Paradise", "ty": "Single", "l": "THAT'S TRANCE!", "yt": "8QusNsVgVi8"},
 {"g": "trance", "s": "Trance", "a": ["Johan Gielen", "Airscape"], "t": "Meraki", "ty": "Single", "l": "Black Hole Recordings", "yt": "ZlBFsZVhcRY"},
