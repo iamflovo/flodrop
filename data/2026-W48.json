@@ -42,5 +42,11 @@
 {"g": "trance", "s": "Trance", "a": ["JES"], "t": "Everything Feels Like Christmas", "ty": "Single", "l": "Magik Muzik", "yt": "x02YrpArmj0"},
 {"g": "trance", "s": "Trance", "a": ["Superstrings"], "t": "All The Things", "ty": "Single", "l": "Armada Music", "yt": "yqthfLfMUnk"},
 {"g": "trance", "s": "Trance", "a": ["PARAFRAME", "Karl Zine"], "t": "Frozen Waves", "ty": "Single", "l": "Black Hole Recordings", "yt": "uvumdFgMwVY"},
-{"g": "trance", "s": "Progressive Trance", "a": ["metakomplex"], "t": "Liminal Space", "ty": "Single", "l": "Pure Progressive", "yt": "2lLl-11RTQA"}
+{"g": "trance", "s": "Progressive Trance", "a": ["metakomplex"], "t": "Liminal Space", "ty": "Single", "l": "Pure Progressive", "yt": "2lLl-11RTQA"},
+{"g": "melo", "s": "Melodic Techno", "a": ["Kevin de Vries", "Cyantist"], "t": "Sempre Sei", "ty": "Single", "l": "Siona Records"},
+{"g": "main", "s": "Mainstage", "a": ["KAAZE", "Elle Vee"], "t": "JUDAS", "ty": "Single", "l": "Smash The House"},
+{"g": "house", "s": "House", "a": ["CASSIMM", "WARED", "Matteo Sodano", "Asiljonn"], "t": "U Got Me Crazy", "ty": "Single", "l": "Cecille", "b": 129, "k": "10B"},
+{"g": "techno", "s": "Techno", "a": ["Oliver Huntemann", "Andre Winter"], "t": "Liminal", "ty": "Single", "l": "Senso Sounds"},
+{"g": "main", "s": "Big Room", "a": ["2ACES", "JUNIVERZ"], "t": "Wasting Time", "ty": "Single", "l": "Revealed Recordings"},
+{"g": "tech", "s": "Bass House", "a": ["Luxo"], "t": "Let It Ride", "ty": "Single", "l": "Catch & Release", "b": 130, "k": "5B"}
 ]

@@ -49,5 +49,10 @@
 {"g": "trance", "s": "Trance", "a": ["Dan Stone", "MØØNE"], "t": "Cold", "ty": "Single", "l": "Future Sound of Egypt", "yt": "LfUix_GhvYA"},
 {"g": "trance", "s": "Trance", "a": ["Artento Divini"], "t": "Higher", "ty": "Single", "l": "High Contrast Recordings", "yt": "XoHyB10y-h4"},
 {"g": "trance", "s": "Trance", "a": ["The Quest"], "t": "Afterlife", "ty": "Single", "l": "In Trance We Trust", "yt": "5tHFFlNTpWA"},
-{"g": "trance", "s": "Trance", "a": ["station2station"], "t": "Route1", "ty": "Single", "l": "Anjunabeats", "yt": "iCCY-_Trkio"}
+{"g": "trance", "s": "Trance", "a": ["station2station"], "t": "Route1", "ty": "Single", "l": "Anjunabeats", "yt": "iCCY-_Trkio"},
+{"g": "main", "s": "Mainstage", "a": ["Blackcode", "Barmuda", "NØSVN"], "t": "Find A Way", "ty": "Single", "l": "Protocol Recordings"},
+{"g": "techno", "s": "Techno", "a": ["Seth Troxler", "Joseph Capriati", "TB-203"], "t": "The Afterlife", "ty": "Single", "l": "Metamorfosi Records", "b": 124, "k": "3B"},
+{"g": "techno", "s": "Techno", "a": ["Cevin Fisher", "Charles D"], "t": "Traction (The Way We Used to Do It) (2026 Mix)", "ty": "Single", "l": "Drumcode"},
+{"g": "melo", "s": "Melodic House", "a": ["RÜFÜS DU SOL"], "t": "In the Moment (Adriatique Remix)", "ty": "Remix", "l": "Rose Avenue / Reprise", "r": ["Adriatique"]},
+{"g": "tech", "s": "Tech House", "a": ["Absolutely", "John Summit"], "t": "DON'T BELIEVE IT (Kasablanca Remix)", "ty": "Remix", "l": "Experts Only", "r": ["Kasablanca"]}
 ]

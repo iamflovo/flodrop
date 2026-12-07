@@ -1,0 +1,185 @@
+{
+ "week": "2026-W49",
+ "list": [
+  {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Junior Jack",
+    "Mark Knight",
+    "James Hurr"
+   ],
+   "t": "Feelings",
+   "ty": "Single",
+   "l": "Toolroom",
+   "n": 104,
+   "sp": "t:1I1J5PKyYma6QjBQTpQnNM",
+   "b": 126,
+   "k": "10A"
+  },
+  {
+   "g": "main",
+   "s": "Future Rave",
+   "a": [
+    "MORTEN"
+   ],
+   "t": "Gimme Dat",
+   "ty": "Single",
+   "l": "Future Rave",
+   "n": 103,
+   "yt": "_3A0bAFXlYM",
+   "bp": "track/gimme-dat/31102329",
+   "b": 132,
+   "k": "7B"
+  },
+  {
+   "g": "melo",
+   "s": "Melodic Techno",
+   "a": [
+    "ARTBAT",
+    "7 SKIES",
+    "Sadie Rose Van"
+   ],
+   "t": "Mi Amor",
+   "ty": "Single",
+   "l": "UPPERGROUND",
+   "n": 92,
+   "bp": "release/mi-amor/7636448"
+  },
+  {
+   "g": "pop",
+   "s": "Dance-Pop",
+   "a": [
+    "Joel Corry",
+    "ESSE"
+   ],
+   "t": "Shine",
+   "ty": "Single",
+   "l": "Sweat It Out",
+   "n": 61
+  },
+  {
+   "g": "tech",
+   "s": "Tech House",
+   "a": [
+    "CID",
+    "EVALINA"
+   ],
+   "t": "Don't Call Me",
+   "ty": "Single",
+   "l": "Insomniac",
+   "n": 61
+  },
+  {
+   "g": "main",
+   "s": "Electro House",
+   "a": [
+    "Afrojack",
+    "Bart B More"
+   ],
+   "t": "Nothing But This",
+   "ty": "Single",
+   "l": "MADMINDS",
+   "n": 60
+  },
+  {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Gorgon City",
+    "GENESI",
+    "Aya Anne"
+   ],
+   "t": "The Answer",
+   "ty": "Single",
+   "l": "REALM"
+  },
+  {
+   "g": "tech",
+   "s": "Tech House",
+   "a": [
+    "Dom Dolla",
+    "Solomun",
+    "Skepta"
+   ],
+   "t": "DANGER DANGER",
+   "ty": "Single",
+   "l": "Three Six Zero",
+   "n": 57
+  },
+  {
+   "g": "tech",
+   "s": "Tech House",
+   "a": [
+    "SIDEPIECE",
+    "95 South"
+   ],
+   "t": "Can I Ride",
+   "ty": "Single",
+   "l": "LIP SERVICE"
+  },
+  {
+   "g": "melo",
+   "s": "Melodic Techno",
+   "a": [
+    "Argy",
+    "Goom Gum",
+    "Josh Wink"
+   ],
+   "t": "Don't Laugh",
+   "ty": "Single",
+   "l": "Nervous",
+   "n": 48
+  },
+  {
+   "g": "melo",
+   "s": "Melodic House",
+   "a": [
+    "KREAM",
+    "BJOERN"
+   ],
+   "t": "Keep Me Up",
+   "ty": "Single",
+   "l": "Liquid Lab",
+   "n": 48
+  },
+  {
+   "g": "melo",
+   "s": "Melodic House",
+   "a": [
+    "Adriatique",
+    "Sissa"
+   ],
+   "t": "Disappear",
+   "ty": "Single",
+   "l": "X Recordings",
+   "n": 48,
+   "bp": "track/disappear/31020459",
+   "b": 126,
+   "k": "2A"
+  },
+  {
+   "g": "tech",
+   "s": "Tech House",
+   "a": [
+    "Mau P"
+   ],
+   "t": "Just A Little Bit More",
+   "ty": "Single",
+   "l": "Interscope",
+   "n": 47
+  },
+  {
+   "g": "pop",
+   "s": "Dance-Pop",
+   "a": [
+    "MEDUZA",
+    "Chromeo"
+   ],
+   "t": "Piece of Your Love",
+   "ty": "Single",
+   "l": "AETERNA",
+   "n": 46
+  }
+ ]
+}

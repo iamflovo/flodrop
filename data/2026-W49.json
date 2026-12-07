@@ -75,5 +75,14 @@
 {"g": "hardt", "s": "Hard Techno", "a": ["T78"], "t": "TENT78 (#3)", "ty": "EP", "l": "Autektone Records"},
 {"g": "hardt", "s": "Hard Techno", "a": ["TRYM", "Gentle Mates", "Mel", "Gotaga"], "t": "Let's Play", "ty": "Single", "l": "All Night Long"},
 {"g": "hardt", "s": "Hard Techno", "a": ["VTSS"], "t": "are you ready", "ty": "Single", "l": "For Your Entertainment"},
-{"g": "hardt", "s": "Hard Techno", "a": ["O.B.I."], "t": "Never Look Back", "ty": "Single", "l": "Techno Germany Records"}
+{"g": "hardt", "s": "Hard Techno", "a": ["O.B.I."], "t": "Never Look Back", "ty": "Single", "l": "Techno Germany Records"},
+{"g": "main", "s": "Mainstage", "a": ["Dirty Signal"], "t": "Dominator", "ty": "Single", "l": "Revealed Recordings", "b": 140, "k": "9B"},
+{"g": "prog", "s": "Progressive House", "a": ["Absolute Zero", "Larza", "Bukkoy"], "t": "Beneath The Smoke", "ty": "Single", "l": "Protocol Recordings"},
+{"g": "main", "s": "Mainstage", "a": ["Hypaton", "Stefi Novo"], "t": "Eat That", "ty": "Single", "l": "Smash The House"},
+{"g": "melo", "s": "Melodic House", "a": ["Mila Journée"], "t": "Encore", "ty": "Single", "l": "Diynamic", "b": 126, "k": "12B"},
+{"g": "techno", "s": "Techno", "a": ["UMEK"], "t": "Gatex (25Y Remixes)", "ty": "EP", "l": "1605", "r": ["Deas", "Hertz"]},
+{"g": "melo", "s": "Melodic House", "a": ["Rampa", "AN21", "Samm (BE)"], "t": "Flexion", "ty": "Single", "b": 107, "k": "12A"},
+{"g": "tech", "s": "Tech House", "a": ["Boss Priester"], "t": "Bow 4 Me", "ty": "Single", "l": "Atlantic Records"},
+{"g": "tech", "s": "Tech House", "a": ["Jay de Lys"], "t": "Forever Pimpin", "ty": "EP", "l": "Baddest Behaviour Records", "b": 129},
+{"g": "tech", "s": "Latin Tech", "a": ["Kolter"], "t": "Pass Me the Salsa", "ty": "Single", "l": "Koltrax", "b": 132, "k": "1A"}
 ]
