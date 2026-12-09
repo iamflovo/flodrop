@@ -38,7 +38,7 @@
 {"g":"main","s":"Mainstage","a":["Showtek"],"t":"MUSIC IS MY DRVG","ty":"Single","yt":"LiBnwBraUnU"},
 {"g":"bass","s":"Bass Music","a":["Space Laces","Nitepunk"],"t":"Do Not Touch","ty":"Single","b":135,"k":"10A","e":8,"m":"bk","yt":"XFia1QHwvms"},
 {"g":"hardt","s":"Hard Techno","a":["T78"],"t":"Takeover","ty":"Single","b":140,"k":"10B","e":8,"m":"bk","yt":"LjnLHfqMzmw"},
-{"g":"bass","s":"Melodic Bass","a":["Trivecta","SABAI"],"t":"Faded Dream","ty":"Single","b":155,"k":"3A","e":7,"m":"bk","q":2},
+{"g":"bass","s":"Melodic Bass","a":["Trivecta","SABAI"],"t":"Faded Dream","ty":"Single","b":155,"k":"3A","e":7,"m":"bk","q":2,"sp":"t:3rvok6YS6cCMGUKOi9EgsA"},
 {"g":"main","s":"Mainstage","a":["Ummet Ozcan"],"t":"Abeyance","ty":"Single","b":139,"k":"9A","e":6,"m":"bk","yt":"2nrnhaJKxOQ"},
 {"g":"techno","s":"Techno","a":["Victor Ruiz","HNGT"],"t":"Dontcha","ty":"Single","b":135,"k":"6B","l":"Drumcode","e":6,"yt":"tVCa412ftUU"},
 {"g":"trance","s":"Trance","a":["Solarstone","Essence"],"t":"Lunar Rings (Taisaku Remix)","ty":"Remix","l":"Pure Trance","yt":"27NOdcVfTmo","r":["Taisaku"],"b":136,"k":"9A","e":7,"m":"bk","q":2},
@@ -55,5 +55,7 @@
 {"g":"techno","s":"Techno","a":["Cevin Fisher","Charles D"],"t":"Traction (The Way We Used to Do It) (2026 Mix)","ty":"Single","l":"Drumcode","b":135,"k":"2B","e":7,"m":"bk","yt":"nlPSYNic4KI"},
 {"g":"melo","s":"Melodic House","a":["RÜFÜS DU SOL"],"t":"In the Moment (Adriatique Remix)","ty":"Remix","l":"Rose Avenue / Reprise","r":["Adriatique"],"b":124,"k":"3A","e":5,"m":"bk","yt":"qP6xBFfTGeI","q":2},
 {"g":"tech","s":"Tech House","a":["Absolutely","John Summit"],"t":"DON'T BELIEVE IT (Kasablanca Remix)","ty":"Remix","l":"Experts Only","r":["Kasablanca"],"b":129,"k":"5A","e":6,"m":"bk","yt":"Kr8yqNnyuNQ"},
-{"g":"main","s":"Electro House","a":["Benny Benassi","The Biz"],"t":"Love Is Gonna Save Us (WILL K Remix)","ty":"Remix","r":["Will K"]}
+{"g":"main","s":"Electro House","a":["Benny Benassi","The Biz"],"t":"Love Is Gonna Save Us (WILL K Remix)","ty":"Remix","r":["Will K"]},
+{"g":"afro","s":"Latin House","a":["Faul & Wad","Juany Bravo"],"t":"Riding High","ty":"Single","l":"Make The Girls Dance Records"},
+{"g":"house","s":"Nu Disco","a":["Tensnake"],"t":"Need Your Lovin (Mike Mago Remix)","ty":"Remix","r":["Mike Mago"]}
 ]
