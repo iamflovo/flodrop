@@ -199,7 +199,7 @@ const major=ts=>{const s=new Map(ts.map(t=>[t,score(t)])),l=[...ts].sort((a,b)=>
 
 const chkL=()=>T.filter(t=>!MS2[t.id]&&(!t.k||!t.b||/[bk]/.test(t.m||''))),chkN=()=>chkL().length;
 const mine0=ts=>{const n=ts.filter(t=>ppl(t).some(fw)).length;return n?n==1?'1 Track von deinen DJs ist da!':n+' Tracks von deinen DJs sind da!':'Die neue Woche ist da!'};
-const fdL=w=>w?FL.filter(f=>f.w==w):FL.filter(f=>f.w==W[0]?.id||!W[0]),fdV=f=>S.fd?.[f.id]||0,fdB=f=>/bootleg|edit|mashup/i.test(f.ty||'');
+const fdL=w=>{const p=prof();return (w?FL.filter(f=>f.w==w):FL.filter(f=>f.w==W[0]?.id||!W[0])).map((f,i)=>[f,i]).sort((x,y)=>psc({...y[0],a:y[0].a},p)-psc({...x[0],a:x[0].a},p)||x[1]-y[1]).map(x=>x[0])},fdV=f=>S.fd?.[f.id]||0,fdB=f=>/bootleg|edit|mashup/i.test(f.ty||'');
 const fdTag=f=>[fdB(f)?'<i class="ft b">Bootleg</i>':f.ty&&f.ty!='Original'?`<i class="ft">${E(f.ty)}</i>`:'',f.fd?'<i class="ft g">Gratis</i>':''].join('');
 const fdCard=f=>`<button class="fc" data-fdo="${E(f.id)}" aria-pressed="${fdo==f.id}" style="--c:${gc(f.g)}"><b>${E(f.t)}</b><span>${E(f.a.join(', '))}</span><em>${E(f.s||gn(f.g)||'')}${fdV(f)>0?' · ♥':''}</em><span class="ftg">${fdTag(f)}</span></button>`;
 const fdPanel=()=>{const f=FL.find(x=>x.id==fdo);if(!f)return '';const u='https://soundcloud.com/'+f.sc,v=fdV(f),set=/\/sets\//.test(f.sc);
