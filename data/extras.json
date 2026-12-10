@@ -53,24 +53,6 @@
    "x": "Extended Mix mit 126 BPM auf Tomorrowland Music."
   },
   {
-   "d": "2027-01-08",
-   "a": [
-    "Hot Chip"
-   ],
-   "t": "A Long Way From Kansas",
-   "ty": "Album",
-   "x": "Neues Album der britischen Elektropop-Band."
-  },
-  {
-   "d": "2027-03-05",
-   "a": [
-    "Martin Garrix"
-   ],
-   "t": "Marty",
-   "ty": "Album",
-   "x": "14 Tracks, benannt nach seinem ersten DJ-Namen. Mit Ed Sheeran, U2, Madonna und Aitana."
-  },
-  {
    "d": "2026-12-11",
    "a": [
     "Kevin de Vries",
@@ -88,6 +70,42 @@
    "t": "Shapeshifter",
    "ty": "Single",
    "x": "Tech House mit 129 BPM auf seinem Label Hot Creations."
+  },
+  {
+   "d": "2027-01-08",
+   "a": [
+    "Hot Chip"
+   ],
+   "t": "A Long Way From Kansas",
+   "ty": "Album",
+   "x": "Neues Album der britischen Elektropop-Band."
+  },
+  {
+   "d": "2027-02-26",
+   "a": [
+    "Armin van Buuren"
+   ],
+   "t": "AWAKE",
+   "ty": "Album",
+   "x": "Doppelalbum mit 36 Tracks, gleichzeitig startet seine Armin-Only-Welttournee in Rotterdam."
+  },
+  {
+   "d": "2027-03-05",
+   "a": [
+    "Martin Garrix"
+   ],
+   "t": "Marty",
+   "ty": "Album",
+   "x": "14 Tracks, benannt nach seinem ersten DJ-Namen. Mit Ed Sheeran, U2, Madonna und Aitana."
+  },
+  {
+   "d": "2027-04-30",
+   "a": [
+    "Purple Disco Machine"
+   ],
+   "t": "COSMOTROPIA",
+   "ty": "Album",
+   "x": "Sein viertes Album, inspiriert von Cosmic Disco und Space-Sounds der 70er und 80er."
   }
  ]
 }
