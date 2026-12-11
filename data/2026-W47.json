@@ -57,5 +57,7 @@
 {"g": "tech", "s": "Tech House", "a": ["Absolutely", "John Summit"], "t": "DON'T BELIEVE IT (Kasablanca Remix)", "ty": "Remix", "l": "Experts Only", "r": ["Kasablanca"], "b": 129, "k": "5A", "e": 7, "m": "bke", "yt": "Kr8yqNnyuNQ"},
 {"g": "main", "s": "Electro House", "a": ["Benny Benassi", "The Biz"], "t": "Love Is Gonna Save Us (WILL K Remix)", "ty": "Remix", "r": ["Will K"]},
 {"g": "afro", "s": "Latin House", "a": ["Faul & Wad", "Juany Bravo"], "t": "Riding High", "ty": "Single", "l": "Make The Girls Dance Records", "b": 123, "k": "12B", "e": 5, "m": "bke"},
-{"g": "house", "s": "Nu Disco", "a": ["Tensnake"], "t": "Need Your Lovin (Mike Mago Remix)", "ty": "Remix", "r": ["Mike Mago"], "b": 130, "k": "8A", "e": 5, "m": "bke"}
+{"g": "house", "s": "Nu Disco", "a": ["Tensnake"], "t": "Need Your Lovin (Mike Mago Remix)", "ty": "Remix", "r": ["Mike Mago"], "b": 130, "k": "8A", "e": 5, "m": "bke"},
+{"g": "tech", "s": "Tech House", "a": ["Rebūke"], "t": "Greetings Earthlings", "ty": "Single", "l": "ERA", "sp": "a:7oevdOW07Rf6vC7jCGeuGL", "b": 127, "k": "8A"},
+{"g": "pop", "s": "Dance", "a": ["SEVEK"], "t": "In The Weekend", "ty": "Single", "l": "Armada Music", "yt": "JI8ueXE1FlQ", "sp": "t:2fUwOrXCG3rZ96CLgLnRiX", "am": "6824800984"}
 ]
