@@ -43,7 +43,14 @@
 "bp": "track/t/12262333",
 "n": "Von Dur nach Moll auf derselben Zahl: wird sofort dunkler.",
 "at": 251,
-"e": 6
+"e": 6,
+"kv": 6,
+"kn": 8,
+"ek": "2B",
+"eb": 127.9,
+"lf": -8.0,
+"tv": "9iforlklnjgvmolc",
+"dz": 1.0
 },
 {
 "ph": "",
@@ -129,7 +136,14 @@
 "bp": "track/together/17022149",
 "n": "Eine Stufe höher, gleicher Sound. Drop auf Drop geht hier gut.",
 "at": 1493,
-"e": 7
+"e": 7,
+"kv": 6,
+"kn": 8,
+"ek": "4B",
+"eb": 128.0,
+"lf": -6.0,
+"tv": "idfkikfmpljqeidf",
+"dz": 1.2
 },
 {
 "ph": "",
@@ -151,7 +165,14 @@
 "bp": "track/impossible-feat-john-martin/15322860",
 "n": "Gleiche Tonart. Nach dem letzten Refrain Luft lassen.",
 "at": 1764,
-"e": 5
+"e": 5,
+"kv": 8,
+"kn": 8,
+"eb": 128.2,
+"lf": -9.0,
+"tv": "hdgcjdheeggef3jc",
+"dz": 1.0,
+"q": 3
 },
 {
 "ph": "Trance-Moment",
@@ -172,7 +193,14 @@
 "bp": "",
 "n": "Gleiche Tonart, 1 BPM schneller. Der emotionalste Übergang im Set.",
 "at": 2007,
-"e": 5
+"e": 5,
+"kv": 6,
+"kn": 8,
+"ek": "6B",
+"eb": 128.1,
+"lf": -8.5,
+"tv": "tqjmhminlijkckfn",
+"dz": 2.0
 },
 {
 "ph": "",
@@ -193,7 +221,14 @@
 "bp": "track/follow/29632120",
 "n": "Eine Stufe höher. Piano-Thema im Break einfaden.",
 "at": 2374,
-"e": 5
+"e": 6,
+"kv": 2,
+"kn": 4,
+"ek": "7B",
+"eb": 129.0,
+"lf": -6.5,
+"tv": "lfdgghkjkpnldnfb",
+"dz": 0.9
 },
 {
 "ph": "",
@@ -254,7 +289,14 @@
 "bp": "track/your-mind/10670339",
 "n": "Eine Stufe höher. Opus ganz leise anfangen und wachsen lassen.",
 "at": 3326,
-"e": 6
+"e": 6,
+"kv": 3,
+"kn": 8,
+"ek": "1B",
+"eb": 125.1,
+"lf": -7.5,
+"tv": "gzzmyqpqlkih7khz",
+"dz": 3.5
 },
 {
 "ph": "Mainstage-Finale",
@@ -274,7 +316,14 @@
 "bp": "",
 "n": "Gleiche Tonart. Erst wechseln, wenn Opus ausgespielt ist.",
 "at": 3783,
-"e": 4
+"e": 1,
+"kv": 6,
+"kn": 8,
+"ek": "11B",
+"eb": 172.3,
+"lf": -19.5,
+"tv": "lf900006520099pz",
+"dz": 3.5
 },
 {
 "ph": "",
@@ -361,7 +410,14 @@
 "bp": "track/levels/15757106",
 "n": "",
 "at": 5116,
-"e": 6
+"e": 6,
+"kv": 5,
+"kn": 8,
+"eb": 126.0,
+"lf": -9.5,
+"tv": "jafb8hh8e96bjbjc",
+"dz": 1.1,
+"q": 3
 }
 ]
 }
