@@ -1,5 +1,44 @@
 {
  "weeks": {
+  "2026-W50": [
+   {
+    "a": [
+     "Daz Paget"
+    ],
+    "t": "Give Me Peace (Original Mix)",
+    "ty": "Original",
+    "g": "house",
+    "s": "House",
+    "sc": "dazpaget/give-me-peace",
+    "d": "2026-12-11",
+    "x": "Original Mix vom Producer selbst, am 11. Dezember erschienen. Kleines Profil, lohnt einen Reinhörer."
+   },
+   {
+    "a": [
+     "Daniel Dee"
+    ],
+    "t": "Cohesion (Radio Edit)",
+    "ty": "Original",
+    "g": "prog",
+    "s": "Progressive House",
+    "l": "Bar Melodia",
+    "sc": "barmelodia/daniel-dee-cohesion-radio-edit-bar-melodia-2",
+    "d": "2026-12-01",
+    "x": "Eigener Track, kein Remix, auf dem kleinen Progressive-Label Bar Melodia. Laut SoundCloud im Dezember erschienen, den genauen Tag konnte ich nicht belegen."
+   },
+   {
+    "a": [
+     "NANDAN"
+    ],
+    "t": "Somebody Special",
+    "ty": "Original",
+    "g": "prog",
+    "s": "Progressive House",
+    "sc": "nandanmusicofficial/somebody-special",
+    "d": "2026-12-01",
+    "x": "Original vom Producer selbst, unbekannter Name mit melodischem Progressive-Sound. Laut SoundCloud im Dezember erschienen, genauer Tag nicht belegt."
+   }
+  ],
   "2026-W49": [
    {
     "a": [
@@ -53,6 +92,18 @@
     "sc": "vibfy32136/where-are-you",
     "d": "2026-12-02",
     "x": "Melodic House, vom Producer selbst veröffentlicht."
+   },
+   {
+    "a": [
+     "David Malushi"
+    ],
+    "t": "Not Giving Up On Us (David Malushi Remix)",
+    "ty": "Remix",
+    "g": "prog",
+    "s": "Progressive House",
+    "sc": "davidmalushi/not-giving-up-on-us-david",
+    "d": "2026-12-04",
+    "x": "Inoffizieller Remix zum neuen Garrix-&-Aitana-Track vom 4. Dezember, vom Producer selbst hochgeladen. Genaues Upload-Datum ist nicht belegt, aber frühestens am Release-Tag."
    }
   ],
   "2026-W47": [
@@ -68,6 +119,43 @@
     "d": "2026-11-17",
     "fd": 1,
     "x": "Der Darude-Klassiker als Tech-House-Edit, die Melodie erkennt jeder sofort. Den Extended Mix gibt der Producer gratis raus."
+   },
+   {
+    "a": [
+     "Berg"
+    ],
+    "t": "Piece Of Your Love (Berg Remix)",
+    "ty": "Bootleg",
+    "g": "house",
+    "s": "House",
+    "sc": "bergsounds/meduza-piece-of-your-love-berg-remix-free-download",
+    "d": "2026-11-20",
+    "x": "Eigener Remix zu MEDUZA & Chromeo (Original vom 20. November) als Free Download. Genaues Upload-Datum nicht belegt.",
+    "fd": 1
+   },
+   {
+    "a": [
+     "SM4SH"
+    ],
+    "t": "Piece Of Your Love (SM4SH Remix)",
+    "ty": "Bootleg",
+    "g": "house",
+    "s": "House",
+    "sc": "deejaysm4sh/meduza-piece-of-your-love-sm4sh-remix",
+    "d": "2026-11-20",
+    "x": "Noch eine Version zum neuen MEDUZA-Track, direkt vom Producer-Profil. Upload-Datum nicht belegt, kam nach dem Original vom 20. November."
+   },
+   {
+    "a": [
+     "Fede Bolander Nielsen"
+    ],
+    "t": "Piece Of Your Love (bolander Remix)",
+    "ty": "Bootleg",
+    "g": "trance",
+    "s": "Trance",
+    "sc": "fede-nielsen/meduza-piece-of-your-love-trance-bolander-remix",
+    "d": "2026-11-20",
+    "x": "Macht aus MEDUZAs House-Track eine Trance-Nummer. Upload-Datum nicht belegt, frühestens nach dem Original vom 20. November."
    }
   ],
   "2026-W46": [
@@ -83,6 +171,21 @@
     "sc": "truthlive/sets/main-stage-music",
     "d": "2026-11-13",
     "x": "Sechs Tracks für große Bühnen: Progressive House und Melodic Techno treffen auf Bass House. Truthlive hatte schon mehrere Beatport-Nummer-1-Tracks."
+   }
+  ],
+  "2026-W48": [
+   {
+    "a": [
+     "ANDR"
+    ],
+    "t": "London (ANDR Rework)",
+    "ty": "Bootleg",
+    "g": "main",
+    "s": "Future Rave",
+    "sc": "officialandr/morten-david-guetta-london",
+    "d": "2026-11-27",
+    "x": "Rework zu MORTEN, Guetta und Tinie Tempahs London (Original vom 27. November), Download ist offen. Upload-Datum selbst nicht belegt.",
+    "fd": 1
    }
   ]
  }

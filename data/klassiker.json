@@ -1,1 +1,69 @@
-{"weeks":{}}
+{
+ "weeks": {
+  "2026-W50": [
+   {
+    "a": [
+     "Swedish House Mafia"
+    ],
+    "t": "Greyhound",
+    "y": "2012",
+    "g": "main",
+    "s": "Progressive/Big Room",
+    "sp": "t:1W66dTWx8ingR3pbDBeqZD",
+    "bp": "track/greyhound/15717516",
+    "x": "Die Hymne aus der Absolut-Vodka-Kampagne von 2012 und einer der letzten großen Instrumental-Tracks des Trios vor der Trennung."
+   },
+   {
+    "a": [
+     "Hardwell"
+    ],
+    "t": "Spaceman",
+    "y": "2012",
+    "g": "main",
+    "s": "Big Room",
+    "bp": "track/spaceman-original-mix/3245917",
+    "x": "Mit diesem Revealed-Banger eroberte Hardwell 2012 die Mainstages, ein Jahr später war er die Nummer 1 im DJ Mag."
+   },
+   {
+    "a": [
+     "Oliver Heldens"
+    ],
+    "t": "Gecko",
+    "y": "2013",
+    "g": "prog",
+    "s": "Future House",
+    "sp": "t:67vhstYNoIeyRDUE6RLT4G",
+    "bp": "track/gecko/5005412",
+    "x": "Erschien auf Tiëstos Label Musical Freedom und gilt als einer der Tracks, die Future House groß gemacht haben; die Vocal-Version mit Becky Hill wurde später ein UK-Nummer-1-Hit."
+   },
+   {
+    "a": [
+     "Don Diablo"
+    ],
+    "t": "On My Mind",
+    "y": "2015",
+    "g": "prog",
+    "s": "Future House",
+    "yt": "r6E3J4GPpjc",
+    "sp": "t:0BBwlCCSQx1SKKo0OrKSjY",
+    "bp": "track/on-my-mind-original-mix/6849112",
+    "x": "Don Diablos Future-House-Hit auf Spinnin' Records, passend zur Woche, in der er mit Tipsy und Rock The Funky Beat gleich zweimal vorne mitspielt."
+   },
+   {
+    "a": [
+     "Laidback Luke",
+     "Steve Aoki",
+     "Lil Jon"
+    ],
+    "t": "Turbulence",
+    "y": "2011",
+    "g": "main",
+    "s": "Electro House",
+    "yt": "y3OzHBEcymw",
+    "sp": "t:0zHan882Qbu8w7O97quSMN",
+    "bp": "track/turbulence-club-mix/1753410",
+    "x": "Electro-House-Abriss von 2011, bei dem Lil Jon die Crowd anschreit, bis alle springen."
+   }
+  ]
+ }
+}

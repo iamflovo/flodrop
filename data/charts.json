@@ -1,22 +1,6 @@
 {
- "week": "2026-W49",
+ "week": "2026-W50",
  "list": [
-  {
-   "g": "house",
-   "s": "House",
-   "a": [
-    "Junior Jack",
-    "Mark Knight",
-    "James Hurr"
-   ],
-   "t": "Feelings",
-   "ty": "Single",
-   "l": "Toolroom",
-   "n": 104,
-   "sp": "t:1I1J5PKyYma6QjBQTpQnNM",
-   "b": 126,
-   "k": "10A"
-  },
   {
    "g": "main",
    "s": "Future Rave",
@@ -26,97 +10,11 @@
    "t": "Gimme Dat",
    "ty": "Single",
    "l": "Future Rave",
-   "n": 103,
+   "n": 89,
    "yt": "_3A0bAFXlYM",
    "bp": "track/gimme-dat/31102329",
    "b": 132,
    "k": "7B"
-  },
-  {
-   "g": "melo",
-   "s": "Melodic Techno",
-   "a": [
-    "ARTBAT",
-    "7 SKIES",
-    "Sadie Rose Van"
-   ],
-   "t": "Mi Amor",
-   "ty": "Single",
-   "l": "UPPERGROUND",
-   "n": 92,
-   "bp": "release/mi-amor/7636448"
-  },
-  {
-   "g": "pop",
-   "s": "Dance-Pop",
-   "a": [
-    "Joel Corry",
-    "ESSE"
-   ],
-   "t": "Shine",
-   "ty": "Single",
-   "l": "Sweat It Out",
-   "n": 61
-  },
-  {
-   "g": "tech",
-   "s": "Tech House",
-   "a": [
-    "CID",
-    "EVALINA"
-   ],
-   "t": "Don't Call Me",
-   "ty": "Single",
-   "l": "Insomniac",
-   "n": 61
-  },
-  {
-   "g": "main",
-   "s": "Electro House",
-   "a": [
-    "Afrojack",
-    "Bart B More"
-   ],
-   "t": "Nothing But This",
-   "ty": "Single",
-   "l": "MADMINDS",
-   "n": 60
-  },
-  {
-   "g": "house",
-   "s": "House",
-   "a": [
-    "Gorgon City",
-    "GENESI",
-    "Aya Anne"
-   ],
-   "t": "The Answer",
-   "ty": "Single",
-   "l": "REALM"
-  },
-  {
-   "g": "tech",
-   "s": "Tech House",
-   "a": [
-    "Dom Dolla",
-    "Solomun",
-    "Skepta"
-   ],
-   "t": "DANGER DANGER",
-   "ty": "Single",
-   "l": "Three Six Zero",
-   "n": 57
-  },
-  {
-   "g": "tech",
-   "s": "Tech House",
-   "a": [
-    "SIDEPIECE",
-    "95 South"
-   ],
-   "t": "Can I Ride",
-   "ty": "Single",
-   "l": "LIP SERVICE"
   },
   {
    "g": "melo",
@@ -129,7 +27,54 @@
    "t": "Don't Laugh",
    "ty": "Single",
    "l": "Nervous",
-   "n": 48
+   "n": 77,
+   "yt": "Iwi-oZ4MdNU",
+   "b": 132,
+   "k": "9B"
+  },
+  {
+   "g": "melo",
+   "s": "Melodic Techno",
+   "a": [
+    "ARTBAT",
+    "7 SKIES",
+    "Sadie Rose Van"
+   ],
+   "t": "Mi Amor",
+   "ty": "Single",
+   "l": "UPPERGROUND",
+   "n": 76,
+   "bp": "release/mi-amor/7636448"
+  },
+  {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Junior Jack",
+    "Mark Knight",
+    "James Hurr"
+   ],
+   "t": "Feelings",
+   "ty": "Single",
+   "l": "Toolroom",
+   "n": 75,
+   "sp": "t:1I1J5PKyYma6QjBQTpQnNM",
+   "b": 126,
+   "k": "10A"
+  },
+  {
+   "g": "tech",
+   "s": "Tech House",
+   "a": [
+    "Don Diablo",
+    "Wax Motif",
+    "Natural Born Chillers"
+   ],
+   "t": "Rock The Funky Beat",
+   "ty": "Single",
+   "l": "Armada",
+   "n": 62,
+   "sp": "t:2sl56uQbAUhUaRUL61AWUx"
   },
   {
    "g": "melo",
@@ -141,33 +86,35 @@
    "t": "Keep Me Up",
    "ty": "Single",
    "l": "Liquid Lab",
-   "n": 48
-  },
-  {
-   "g": "melo",
-   "s": "Melodic House",
-   "a": [
-    "Adriatique",
-    "Sissa"
-   ],
-   "t": "Disappear",
-   "ty": "Single",
-   "l": "X Recordings",
-   "n": 48,
-   "bp": "track/disappear/31020459",
-   "b": 126,
-   "k": "2A"
+   "n": 59
   },
   {
    "g": "tech",
    "s": "Tech House",
    "a": [
-    "Mau P"
+    "Alok",
+    "Volkoder",
+    "Run-DMC"
    ],
-   "t": "Just A Little Bit More",
+   "t": "It's Like That",
    "ty": "Single",
-   "l": "Interscope",
-   "n": 47
+   "l": "Sony",
+   "n": 58,
+   "yt": "A7CLO0TUiAM",
+   "b": 130,
+   "k": "9A"
+  },
+  {
+   "g": "main",
+   "s": "Electro House",
+   "a": [
+    "Afrojack",
+    "Bart B More"
+   ],
+   "t": "Nothing But This",
+   "ty": "Single",
+   "l": "MADMINDS",
+   "n": 58
   },
   {
    "g": "pop",
@@ -179,7 +126,87 @@
    "t": "Piece of Your Love",
    "ty": "Single",
    "l": "AETERNA",
-   "n": 46
+   "n": 54
+  },
+  {
+   "g": "pop",
+   "s": "Dance-Pop",
+   "a": [
+    "Joel Corry",
+    "ESSE"
+   ],
+   "t": "Shine",
+   "ty": "Single",
+   "l": "Sweat It Out",
+   "n": 54
+  },
+  {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Elvis Guetta",
+    "James Brown"
+   ],
+   "t": "The Boss",
+   "ty": "Single",
+   "l": "Defected",
+   "n": 54,
+   "yt": "RPzqXCV-kLY"
+  },
+  {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Chicago"
+   ],
+   "t": "Street Player (ESSED Remix)",
+   "ty": "Single",
+   "l": "Spinnin' Deep",
+   "n": 51
+  },
+  {
+   "g": "melo",
+   "s": "Melodic Techno",
+   "a": [
+    "Kryder"
+   ],
+   "t": "Interstellar (Cornfield Chase)",
+   "ty": "Single",
+   "l": "Black Hole",
+   "n": 51,
+   "yt": "HLTL-kro3XA",
+   "bp": "track/interstellar-cornfield-chase/31231685",
+   "b": 130,
+   "k": "8A"
+  },
+  {
+   "g": "house",
+   "s": "House",
+   "a": [
+    "Gorgon City",
+    "GENESI",
+    "Aya Anne"
+   ],
+   "t": "The Answer",
+   "ty": "Single",
+   "l": "REALM",
+   "n": 49
+  },
+  {
+   "g": "main",
+   "s": "Future Rave",
+   "a": [
+    "MORTEN",
+    "David Guetta",
+    "Tinie Tempah"
+   ],
+   "t": "London",
+   "ty": "Single",
+   "l": "Future Rave",
+   "n": 47,
+   "yt": "2WYpeCympN0",
+   "b": 130,
+   "k": "12B"
   }
  ]
 }
