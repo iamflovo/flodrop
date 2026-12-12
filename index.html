@@ -678,11 +678,12 @@ const kiOne=async(K,buf)=>{const SR=16000,a=await new OfflineAudioContext(1,SR,S
 const kiMeas=async t=>{if(KI[t.id])return KI[t.id];const K=await kiLoad(),us=(await Promise.all([pA(t),pD(t)])).filter(Boolean).slice(0,1),r=[];for(const u of us){try{r.push(await kiOne(K,await (await lim5(fetch(u),12000)).arrayBuffer()))}catch(er){console.warn(er)}}if(!r.length)return null;
  const av=k=>+(r.reduce((s,x)=>s+x[k],0)/r.length).toFixed(3),ds=r[0].ds.map((_,j)=>r.reduce((s,x)=>s+x.ds[j],0)/r.length),st=Object.keys(DSN).map(i=>[+i,ds[i]]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([i,p])=>[i,+p.toFixed(3)]);
  const o={v:1,hap:av('hap'),sad:av('sad'),rel:av('rel'),agg:av('agg'),ins:av('ins'),fem:av('fem'),mal:av('mal'),par:av('par'),st};KI[t.id]=o;try{localStorage.flodropki=JSON.stringify(KI)}catch(er){}kiApply(t);return o};
-const kiApply=t=>{const o=KI[t.id];if(!o||t.md)return;const q=x=>Math.round(Math.max(0,Math.min(1,x))*35).toString(36);t.md=[o.hap,o.sad,o.rel,o.agg,o.ins,o.fem,o.mal,o.par].map(q).join('');const tot=o.st.reduce((s,x)=>s+x[1],0)||1;t.ds=o.st.map(([i,p])=>[DSN[i],Math.round(p/tot*100)])};
+const kiRank=(x,j)=>{const qq=ECAL?.ki?.[j];if(!qq)return x;let i=0;while(i<qq.length&&x>qq[i])i++;return i/qq.length};
+const kiApply=t=>{const o=KI[t.id];if(!o||t.md)return;const q=x=>Math.round(Math.max(0,Math.min(1,x))*35).toString(36);t.md=[o.hap,o.sad,o.rel,o.agg,o.ins,o.fem,o.mal,o.par].map((x,j)=>q(kiRank(x,j))).join('');const tot=o.st.reduce((s,x)=>s+x[1],0)||1;t.ds=o.st.map(([i,p])=>[DSN[i],Math.round(p/tot*100)])};
 const mdv=t=>typeof t.md=='string'&&t.md.length==8?[...t.md].map(c=>parseInt(c,36)/35):null;
-const moods=t=>{const v=mdv(t);if(!v)return [];const [h,sd,rl,ag,,,,pa]=v,o=[];if(ag>=.55)o.push('aggressiv');if(h>=.55)o.push('euphorisch');if(sd>=.5)o.push('melancholisch');if(rl>=.6)o.push('entspannt');if(pa>=.12)o.push('Party');if(!o.length)o.push(h>=sd?'eher positiv':'eher dunkel');return o.slice(0,3)};
-const voc=t=>{const v=mdv(t);if(!v)return '';const [,,,,ins,fem,mal]=v;return ins>=.45&&ins>fem&&ins>mal?'instrumental':fem>=mal&&fem>=.12?'weibliche Vocals':mal>=.12?'männliche Vocals':'kaum Vocals'};
-const isVoc=t=>{const x=voc(t);return x=='weibliche Vocals'||x=='männliche Vocals'},isIns=t=>{const x=voc(t);return x=='instrumental'||x=='kaum Vocals'};
+const moods=t=>{const v=mdv(t);if(!v)return [];const [h,sd,rl,ag,,,,pa]=v,o=[[ag,'aggressiv'],[h,'euphorisch'],[sd,'melancholisch'],[rl,'entspannt'],[pa,'Party']].filter(x=>x[0]>=.7).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);if(!o.length)o.push(h>=sd?'eher positiv':'eher dunkel');return o.slice(0,3)};
+const voc=t=>{const v=mdv(t);if(!v)return '';const [,,,,ins,fem,mal]=v;return ins>=.75&&ins>=fem&&ins>=mal?'instrumental':fem>=.7&&fem>=mal?'weibliche Vocals':mal>=.7?'männliche Vocals':''};
+const isVoc=t=>{const x=voc(t);return x=='weibliche Vocals'||x=='männliche Vocals'},isIns=t=>voc(t)=='instrumental';
 // ---------- Übergang probehören ----------
 let XF=null;
 const xfStop=()=>{if(XF){clearTimeout(XF.tm);try{XF.ctx.close()}catch(e){}}XF=null;document.querySelector('.xfb')?.remove();document.querySelectorAll('[data-xf][aria-pressed=true]').forEach(b=>b.setAttribute('aria-pressed','false'))};

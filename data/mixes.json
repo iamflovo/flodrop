@@ -50,7 +50,22 @@
 "eb": 127.9,
 "lf": -8.0,
 "tv": "9iforlklnjgvmolc",
-"dz": 1.0
+"dz": 1.0,
+"md": "v80j0vzz",
+"ds": [
+[
+"House",
+54
+],
+[
+"Techno",
+25
+],
+[
+"Progressive House",
+21
+]
+]
 },
 {
 "ph": "",
@@ -143,7 +158,22 @@
 "eb": 128.0,
 "lf": -6.0,
 "tv": "idfkikfmpljqeidf",
-"dz": 1.2
+"dz": 1.2,
+"md": "ngjr0vgv",
+"ds": [
+[
+"Electro House",
+42
+],
+[
+"Hands Up",
+36
+],
+[
+"House",
+21
+]
+]
 },
 {
 "ph": "",
@@ -172,7 +202,22 @@
 "lf": -9.0,
 "tv": "hdgcjdheeggef3jc",
 "dz": 1.0,
-"q": 3
+"q": 3,
+"md": "jgcrrnjg",
+"ds": [
+[
+"Electro House",
+45
+],
+[
+"Progressive House",
+32
+],
+[
+"Tech Trance",
+23
+]
+]
 },
 {
 "ph": "Trance-Moment",
@@ -200,7 +245,22 @@
 "eb": 128.1,
 "lf": -8.5,
 "tv": "tqjmhminlijkckfn",
-"dz": 2.0
+"dz": 2.0,
+"md": "gvz00zgc",
+"ds": [
+[
+"House",
+42
+],
+[
+"Electro House",
+32
+],
+[
+"Progressive House",
+25
+]
+]
 },
 {
 "ph": "",
@@ -228,7 +288,22 @@
 "eb": 129.0,
 "lf": -6.5,
 "tv": "lfdgghkjkpnldnfb",
-"dz": 0.9
+"dz": 0.9,
+"md": "rnrjv40c",
+"ds": [
+[
+"Electro House",
+43
+],
+[
+"Progressive House",
+33
+],
+[
+"Hands Up",
+24
+]
+]
 },
 {
 "ph": "",
@@ -296,7 +371,22 @@
 "eb": 125.1,
 "lf": -7.5,
 "tv": "gzzmyqpqlkih7khz",
-"dz": 3.5
+"dz": 3.5,
+"md": "000gnggg",
+"ds": [
+[
+"Techno",
+58
+],
+[
+"Neo Trance",
+26
+],
+[
+"Deep Techno",
+16
+]
+]
 },
 {
 "ph": "Mainstage-Finale",
@@ -323,7 +413,22 @@
 "eb": 172.3,
 "lf": -19.5,
 "tv": "lf900006520099pz",
-"dz": 3.5
+"dz": 3.5,
+"md": "nzz0zgg4",
+"ds": [
+[
+"Progressive House",
+48
+],
+[
+"Techno",
+28
+],
+[
+"Neo Trance",
+24
+]
+]
 },
 {
 "ph": "",
@@ -417,7 +522,22 @@
 "lf": -9.5,
 "tv": "jafb8hh8e96bjbjc",
 "dz": 1.1,
-"q": 3
+"q": 3,
+"md": "gzr0zzz0",
+"ds": [
+[
+"Ambient",
+33
+],
+[
+"Experimental",
+33
+],
+[
+"Neofolk",
+33
+]
+]
 }
 ]
 }
